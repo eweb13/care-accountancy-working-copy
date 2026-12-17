@@ -511,6 +511,23 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
   .mcard .macts .i{width:16px;height:16px}
   .mcard .mx{position:absolute;top:8px;right:8px;width:32px;height:32px;border:0;border-radius:50%;background:#F5EFEB;color:#1A1414;font-size:20px;line-height:1;cursor:pointer}
 }
+/* enquiry form */
+.field textarea{width:100%;min-height:96px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:12px 14px;font:inherit;font-size:16.5px;resize:vertical;line-height:1.45}
+.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 22%,transparent)}
+.field .opt{font-weight:400;color:var(--muted)}
+fieldset.field{border:0;margin:0;padding:0;min-width:0}
+fieldset.field[hidden]{display:none}
+.chips legend{display:block;font-weight:600;color:var(--ink);font-size:15px;margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips legend{width:100%}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:50px;font-weight:600;font-size:15px;color:var(--ink);background:var(--bg);cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
+.chip span:hover{border-color:var(--brand)}
+.chip input:checked+span{background:var(--btn);border-color:var(--btn);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.speak-card .fine{text-align:center}
+@media (max-width:420px){.speak-card .row2{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "name": "Care Accountancy", "url": "https://careaccountancy.co.uk/", "email": "info@careaccountancy.co.uk", "department": [{"@type": "AccountingService", "name": "Care Accountancy – Leeds", "telephone": "+441138870218", "address": {"@type": "PostalAddress", "streetAddress": "94 Street Lane, Roundhay", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Batley", "telephone": "+441924927447", "address": {"@type": "PostalAddress", "streetAddress": "504B Bradford Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – London", "telephone": "+442080908998", "address": {"@type": "PostalAddress", "streetAddress": "180 King's Cross Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Bradford", "telephone": "+441274296345", "address": {"@type": "PostalAddress", "streetAddress": "370A Otley Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Birmingham", "telephone": "+441217268542", "address": {"@type": "PostalAddress", "streetAddress": "9 Sheaf Lane, Coventry Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Reading", "telephone": "+441184663466", "address": {"@type": "PostalAddress", "streetAddress": "9 Greyfriars Road", "addressCountry": "GB"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the first consultation free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your first consultation is free with no obligation, so you can see if we're the right fit."}}, {"@type": "Question", "name": "How much do your services cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on what you need. We agree a fixed fee with you before any work starts, so there are no surprises."}}, {"@type": "Question", "name": "How do I switch from my current accountant?", "acceptedAnswer": {"@type": "Answer", "text": "Just get in touch. With your permission we contact your current accountant, collect your records and take over your deadlines."}}, {"@type": "Question", "name": "Do I need to visit an office?", "acceptedAnswer": {"@type": "Answer", "text": "No. You're welcome to visit any of our six offices, or work with us by phone, email, WhatsApp and video call."}}, {"@type": "Question", "name": "Can you help if HMRC has opened an enquiry?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We support clients through HMRC enquiries and can deal with HMRC for you. Call us as early as you can."}}]}</script>
@@ -607,7 +624,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
         <p class="rtag"></p>
         <h3 class="rhead"></h3>
         <p class="rbody"></p>
-        <div class="racts"><button class="btn btn-brand" type="button" data-sheet="call"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1l-2.2 2.23Z"/></svg>Call your local office</button><a class="btn btn-ghost" href="#speak" data-focus-form data-service="VAT / MTD">Request a callback</a></div>
+        <div class="racts"><button class="btn btn-brand" type="button" data-sheet="call"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1l-2.2 2.23Z"/></svg>Call your local office</button><a class="btn btn-ghost" href="#speak" data-focus-form data-service="Making Tax Digital">Send an enquiry</a></div>
         <button class="restart" type="button">Start again</button>
       </div>
     </div>
@@ -707,7 +724,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
     <div class="speak-copy">
       <p class="eyebrow">Speak to us</p>
       <h2>Talk to a chartered accountant</h2>
-      <p>Leave your number and your nearest office will call you back, usually the same working day.</p>
+      <p>Send us your details and tell us how you'd like us to get in touch. Your nearest office will reply, usually the same working day.</p>
       <div class="speak-acts">
         <button class="btn btn-gold" type="button" data-sheet="call"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1l-2.2 2.23Z"/></svg>Call your local office</button>
         <button class="btn btn-outline" type="button" data-sheet="wa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.5 3.5a12 12 0 0 1 17 17 12 12 0 0 1-13.8 2.3l-5.8.7a.4.4 0 0 1-.4-.4l.7-5.8A12 12 0 0 1 3.5 3.5Zm3.6 17 .3.2a9.9 9.9 0 0 0 11.5-1.8 9.8 9.8 0 1 0-15.7-2.2l.2.3-.5 3.9c0 .1.1.2.2.2l4-.6Zm6.5-7-.9 1.2a9.8 9.8 0 0 1-3.5-3.5l1.2-1a.8.8 0 0 0 .2-.9L9.6 7a.8.8 0 0 0-.9-.4l-2 .5a.8.8 0 0 0-.6.9 11.8 11.8 0 0 0 10 10 .8.8 0 0 0 .9-.6l.5-2a.8.8 0 0 0-.4-1l-2.5-1a.8.8 0 0 0-1 .2Z"/></svg>WhatsApp us</button>
@@ -715,15 +732,18 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
       <p class="speak-mail"><a href="mailto:info@careaccountancy.co.uk">info@careaccountancy.co.uk</a></p>
     </div>
     <div class="speak-card" aria-labelledby="speak-h">
-      <h3 id="speak-h">Request a free callback</h3>
-      <form class="form js-lead" data-form="speak" novalidate>
-  <div class="field"><label for="speak-name">Name</label><input id="speak-name" name="name" type="text" autocomplete="name" required></div>
-  <div class="field"><label for="speak-phone">Phone number</label><input id="speak-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <h3 id="speak-h">Send us an enquiry</h3>
+      <form class="form js-lead enq" data-form="enquiry" novalidate>
+  <div class="field"><label for="enq-name">Name</label><input id="enq-name" name="name" type="text" autocomplete="name" required></div>
   <div class="row2">
-    <div class="field"><label for="speak-office">Nearest office</label><select id="speak-office" name="office"><option value="">Any office</option><option value="leeds">Leeds</option><option value="batley">Batley</option><option value="london">London</option><option value="bradford">Bradford</option><option value="birmingham">Birmingham</option><option value="reading">Reading</option></select></div>
-    <div class="field"><label for="speak-need">Help with</label><select id="speak-need" name="service"><option value="">Choose…</option><option>Accounts</option><option>Self Assessment</option><option>VAT / MTD</option><option>Payroll</option><option>Tax planning</option><option>Landlord tax</option><option>Switching accountant</option><option>HMRC enquiry</option><option>Something else</option></select></div>
+    <div class="field"><label for="enq-phone">Phone</label><input id="enq-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+    <div class="field"><label for="enq-email">Email</label><input id="enq-email" name="email" type="email" autocomplete="email" inputmode="email"></div>
   </div>
-  <button class="btn btn-brand btn-block" type="submit">Request a free callback</button>
+  <div class="field"><label for="enq-office">Nearest office</label><select id="enq-office" name="office"><option value="">Any office</option><option value="leeds">Leeds</option><option value="batley">Batley</option><option value="london">London</option><option value="bradford">Bradford</option><option value="birmingham">Birmingham</option><option value="reading">Reading</option></select></div>
+  <fieldset class="field chips" data-group="method"><legend>How would you like us to contact you?</legend><label class="chip"><input type="radio" name="method" value="phone" checked><span>Phone call</span></label><label class="chip"><input type="radio" name="method" value="email"><span>Email</span></label><label class="chip"><input type="radio" name="method" value="video"><span>Video meeting</span></label></fieldset>
+  <fieldset class="field chips" data-group="time"><legend>Best time to call <span class="opt">(optional)</span></legend><label class="chip"><input type="radio" name="time" value="morning"><span>Morning</span></label><label class="chip"><input type="radio" name="time" value="afternoon"><span>Afternoon</span></label><label class="chip"><input type="radio" name="time" value="evening"><span>Evening</span></label></fieldset>
+  <div class="field"><label for="enq-msg">Your question or extra information <span class="opt">(optional)</span></label><textarea id="enq-msg" name="message" rows="3"></textarea></div>
+  <button class="btn btn-brand btn-block" type="submit">Send enquiry</button>
   <p class="fine">We'll only use your details to reply to your enquiry. <a href="https://careaccountancy.co.uk/privacy-policy/">Privacy policy</a></p>
   <div class="form-msg" role="status" aria-live="polite"></div>
 </form>
@@ -822,7 +842,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
   document.querySelectorAll('[data-focus-form]').forEach(function (a) {
     a.addEventListener('click', function () {
       var f = document.querySelector('#speak form');
-      if (a.dataset.service) { var s = f.querySelector('[name=service]'); s.value = a.dataset.service; }
+      if (a.dataset.service) { var s = f.querySelector('[name=service]'); if (s) s.value = a.dataset.service; else { var m = f.querySelector('[name=message]'); if (m && !m.value) m.value = 'I would like help with ' + a.dataset.service + '.'; } }
       setTimeout(function () { f.querySelector('input').focus({ preventScroll: true }); }, 400);
     });
   });
@@ -862,15 +882,25 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
   document.querySelectorAll('.js-lead').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       e.preventDefault();
-      var msg = f.querySelector('.form-msg'), ok = true;
-      ['name', 'phone'].forEach(function (n) {
-        var el = f.querySelector('[name=' + n + ']');
-        var bad = !el.value.trim() || (n === 'phone' && el.value.replace(/\D/g, '').length < 10);
-        el.setAttribute('aria-invalid', bad ? 'true' : 'false'); if (bad) ok = false;
-      });
-      if (!ok) { msg.className = 'form-msg err'; msg.textContent = 'Please add your name and a valid phone number.'; return; }
+      var msg = f.querySelector('.form-msg'), ok = true, why = '';
+      function bad(el, isBad) { if (el) el.setAttribute('aria-invalid', isBad ? 'true' : 'false'); if (isBad) ok = false; }
+      var nm = f.querySelector('[name=name]'), ph = f.querySelector('[name=phone]'), em = f.querySelector('[name=email]');
+      var phOk = ph && ph.value.replace(/\D/g, '').length >= 10, emOk = em && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+      bad(nm, !nm.value.trim()); if (!nm.value.trim()) why = 'Please add your name.';
+      if (f.classList.contains('enq')) {
+        var meth = (f.querySelector('[name=method]:checked') || {}).value;
+        bad(ph, false); bad(em, false);
+        if (ph.value.trim() && !phOk) { bad(ph, true); why = why || 'Please check your phone number.'; }
+        if (em.value.trim() && !emOk) { bad(em, true); why = why || 'Please check your email address.'; }
+        if (!phOk && !emOk) { bad(ph, true); bad(em, true); why = why || 'Please add a phone number or email address.'; }
+        if (meth === 'phone' && !phOk) { bad(ph, true); why = why || 'Please add your phone number so we can call you.'; }
+        if ((meth === 'email' || meth === 'video') && !emOk) { bad(em, true); why = why || 'Please add your email address so we can reply.'; }
+      } else {
+        bad(ph, !phOk); if (!phOk) why = why || 'Please add a valid phone number.';
+      }
+      if (!ok) { msg.className = 'form-msg err'; msg.textContent = why || 'Please check the highlighted fields.'; var first = f.querySelector('[aria-invalid=true]'); if (first) first.focus(); return; }
       var data = Object.fromEntries(new FormData(f).entries()); data.page = location.href; data.form = f.dataset.form;
-      function done() { msg.className = 'form-msg ok'; msg.textContent = 'Thank you. One of our accountants will call you back shortly.'; f.reset(); track('callback_submit', { office: data.office || '' }); }
+      function done() { msg.className = 'form-msg ok'; msg.textContent = f.classList.contains('enq') ? 'Thank you. Your nearest office will be in touch shortly.' : 'Thank you. One of our accountants will call you back shortly.'; f.reset(); track('callback_submit', { office: data.office || '' }); }
       if (!FORM_ENDPOINT) { done(); msg.textContent += ' (Preview: not sent anywhere yet.)'; return; }
       fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
         .then(function (r) { if (!r.ok) throw new Error(r.status); done(); })
@@ -967,6 +997,12 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
     var k = document.querySelector('[data-g-count]'); if (k) k.textContent = 'from ' + c + ' Google reviews';
     var s = document.querySelector('[data-g-summary]'); if (s) s.textContent = r + ' from ' + c + ' Google reviews';
   }
+  document.querySelectorAll('.enq').forEach(function (f) {
+    var t = f.querySelector('[data-group=time]');
+    function sync() { var m = (f.querySelector('[name=method]:checked') || {}).value; t.hidden = m !== 'phone'; }
+    f.addEventListener('change', function (e) { if (e.target.name === 'method') sync(); }); sync();
+  });
+
   var y = document.querySelector('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 })();
 </script>
