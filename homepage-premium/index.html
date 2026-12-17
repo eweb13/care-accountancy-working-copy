@@ -456,6 +456,23 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 @media (max-width:419px){.srow{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 16px}.snum{font-size:16px}}
 @media (max-width:359px){.word small{display:none}.word b{font-size:13px;letter-spacing:.06em}.mark{width:38px;height:28px}.head-acts{gap:6px}.theme-btn,.nav-toggle{width:42px;height:42px}}
 @media (max-width:359px){.word b{font-size:12px;letter-spacing:.04em}.brand{gap:7px}}
+/* Google rating */
+.t-stars{display:flex;gap:3px;color:var(--gold)}.t-stars .i{width:17px;height:17px}
+.gcard{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-bottom:28px;padding:26px 28px;border-radius:18px;background:linear-gradient(135deg,#2A0C0E,#4A1418);color:#fff;box-shadow:0 24px 50px -30px rgba(40,10,10,.6)}
+.g-score{display:flex;align-items:center;gap:18px}
+.g-num{font-family:var(--head);font-size:56px;line-height:1;color:#fff}
+.g-num:not([hidden])+div{border-left:1px solid rgba(233,196,122,.4);padding-left:18px}
+.g-stars{display:flex;gap:4px;color:#E9C47A}.g-stars .i{width:24px;height:24px}
+.g-label{margin-top:8px!important;font-size:16px;color:rgba(255,255,255,.85)}
+.g-btn{color:#fff!important;border-color:rgba(255,255,255,.55)!important;min-height:48px}
+.g-btn:hover{background:#fff!important;color:#2A0C0E!important}
+.g-btn .i{width:16px;height:16px}
+.quote .stars{color:var(--gold)}
+/* credits */
+.credits{margin-top:14px;font-size:12.5px;color:var(--muted)}
+.credits summary{cursor:pointer;display:inline-block;padding:6px 0}
+.credits p{margin-top:6px;max-width:760px;line-height:1.5}
+.trust-row .t-stars{color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "name": "Care Accountancy", "url": "https://careaccountancy.co.uk/", "email": "info@careaccountancy.co.uk", "department": [{"@type": "AccountingService", "name": "Care Accountancy – Leeds", "telephone": "+441138870218", "address": {"@type": "PostalAddress", "streetAddress": "94 Street Lane, Roundhay", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Batley", "telephone": "+441924927447", "address": {"@type": "PostalAddress", "streetAddress": "504B Bradford Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – London", "telephone": "+442080908998", "address": {"@type": "PostalAddress", "streetAddress": "180 King's Cross Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Bradford", "telephone": "+441274296345", "address": {"@type": "PostalAddress", "streetAddress": "370A Otley Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Birmingham", "telephone": "+441217268542", "address": {"@type": "PostalAddress", "streetAddress": "9 Sheaf Lane, Coventry Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Reading", "telephone": "+441184663466", "address": {"@type": "PostalAddress", "streetAddress": "9 Greyfriars Road", "addressCountry": "GB"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the first consultation free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your first consultation is free with no obligation, so you can see if we're the right fit."}}, {"@type": "Question", "name": "How much do your services cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on what you need. We agree a fixed fee with you before any work starts, so there are no surprises."}}, {"@type": "Question", "name": "How do I switch from my current accountant?", "acceptedAnswer": {"@type": "Answer", "text": "Just get in touch. With your permission we contact your current accountant, collect your records and take over your deadlines."}}, {"@type": "Question", "name": "Do I need to visit an office?", "acceptedAnswer": {"@type": "Answer", "text": "No. You're welcome to visit any of our six offices, or work with us by phone, email, WhatsApp and video call."}}, {"@type": "Question", "name": "Can you help if HMRC has opened an enquiry?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We support clients through HMRC enquiries and can deal with HMRC for you. Call us as early as you can."}}]}</script>
@@ -513,7 +530,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
     <div><strong>ICAEW</strong><span>Chartered firm</span></div>
     <div><strong>6 offices</strong><span>Leeds to London</span></div>
     <div><strong>Fixed fees</strong><span>Agreed upfront</span></div>
-    <div><strong>Free</strong><span>First consultation</span></div>
+    <div class="t-google"><strong class="t-stars" role="img" aria-label="5-star rated"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg></strong><span data-g-summary>Rated on Google</span></div>
   </div>
 </section>
 
@@ -565,6 +582,16 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
     <div class="head">
       <p class="eyebrow">Client reviews</p>
       <h2>What our clients say</h2>
+    </div>
+    <div class="gcard" data-g-card>
+      <div class="g-score">
+        <span class="g-num" data-g-rating hidden></span>
+        <div>
+          <span class="g-stars" role="img" aria-label="5-star rated"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg></span>
+          <p class="g-label"><span data-g-count>Rated by our clients on Google</span></p>
+        </div>
+      </div>
+      <a class="btn btn-ghost g-btn" href="https://www.google.com/maps/search/Care+Accountancy" target="_blank" rel="noopener">Read our Google reviews <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
     <div class="quotes"><figure class="quote"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg></span><blockquote>Excellent accountants, extremely personable and diligent. My business success has been enhanced via the support of Care Accountancy. Thank you!</blockquote><figcaption><span class="av" aria-hidden="true">JD</span>Joseph Darcy</figcaption></figure><figure class="quote"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg></span><blockquote>They look after company accounts as well as my payroll and VAT… I highly recommend this company as they are very helpful.</blockquote><figcaption><span class="av" aria-hidden="true">IM</span>Irkhab Mehrban</figcaption></figure><figure class="quote"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1L12 2z"/></svg></span><blockquote>Care Accountancy are excellent accountants who provide excellent financial advice as well as a wide range of services. They are highly professional.</blockquote><figcaption><span class="av" aria-hidden="true">ZS</span>Zulqarnain Saddique</figcaption></figure></div>
   </div>
@@ -680,7 +707,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
       <div><h3>Services</h3><ul class="foot-links"><li><a href="https://careaccountancy.co.uk/accounting-tax/">Accounting &amp; tax</a></li><li><a href="https://careaccountancy.co.uk/business-tax-planning/">Business tax planning</a></li><li><a href="https://careaccountancy.co.uk/capital-gains-tax-advice/">Capital gains tax</a></li><li><a href="https://careaccountancy.co.uk/probate-process/">Probate</a></li><li><a href="https://careaccountancy.co.uk/mortgage-services/">Mortgages</a></li></ul></div>
     </div>
     <div class="foot-base"><p>© <span data-year>2026</span> Care Accountancy. All rights reserved.</p><p><a href="https://careaccountancy.co.uk/privacy-policy/">Privacy policy</a></p></div>
-    <p class="credits">Photos: Leeds Town Hall by Illiya Vjestica (Unsplash). From Wikimedia Commons: Batley Town Hall by Mtaylor848 (CC BY-SA 4.0); St Pancras by Bex Walton (CC BY 4.0); Bradford City Hall by Tim Green (CC BY 2.0); Council House, Birmingham by Mutney (CC BY-SA 4.0); Maiwand Lion, Reading by Jim Linwood (CC BY 2.0). Images cropped.</p>
+    <details class="credits"><summary>Photo credits</summary><p>Leeds Town Hall: Illiya Vjestica (Unsplash). Batley Town Hall: Mtaylor848, CC BY-SA 4.0. St Pancras: Bex Walton, CC BY 4.0. Bradford City Hall: Tim Green, CC BY 2.0. Council House, Birmingham: Mutney, CC BY-SA 4.0. Maiwand Lion, Reading: Jim Linwood, CC BY 2.0. All via Wikimedia Commons unless stated; images cropped.</p></details>
   </div>
 </footer>
 
@@ -876,6 +903,14 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
     els.forEach(function (el, i) { el.classList.add('reveal'); el.style.transitionDelay = (i % 4) * 60 + 'ms'; io.observe(el); });
   }
 
+  /* Google rating: filled in when the live Google data is connected (window.CA_GOOGLE = {rating, count}) */
+  var G = window.CA_GOOGLE;
+  if (G && G.rating && G.count) {
+    var r = (Math.round(G.rating * 10) / 10).toFixed(1), c = Number(G.count).toLocaleString('en-GB');
+    var n = document.querySelector('[data-g-rating]'); if (n) { n.textContent = r; n.hidden = false; }
+    var k = document.querySelector('[data-g-count]'); if (k) k.textContent = 'from ' + c + ' Google reviews';
+    var s = document.querySelector('[data-g-summary]'); if (s) s.textContent = r + ' from ' + c + ' Google reviews';
+  }
   var y = document.querySelector('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 })();
 </script>
