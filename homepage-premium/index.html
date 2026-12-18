@@ -20,7 +20,7 @@
 :root{
   --brand:#6B1818;--brand-2:#521212;--brand-ink:#6B1818;--tint:#F7EEEE;--gold:#B08A3A;
   --bg:#FCFAF8;--bg-alt:#F5EFEB;--surface:#FFFFFF;--ink:#1A1414;--text:#3A3539;--muted:#5F5A5E;--line:#E8E1E0;
-  --btn:#6B1818;--btn-hover:#521212;--btn-text:#FFFFFF;--hero:#FAF6F5;--final:#3A0E0E;
+  --btn:#6B1818;--btn-hover:#521212;--btn-text:#FFFFFF;--hero:#FAF6F5;--final:#6B1818;
   --wa:#157A3F;--wa-hover:#10642F;--shadow:0 18px 40px -24px rgba(60,15,15,.35);--r:16px;
   --head:"Playfair Display",Georgia,"Times New Roman",serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color-scheme:light;
 }
@@ -324,7 +324,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 
 /* hero with photo */
 .hero{background:#1E0A0B;border-bottom:0;color:#fff;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(26,8,9,.94) 0%,rgba(52,12,14,.86) 38%,rgba(70,16,18,.55) 70%,rgba(70,16,18,.35) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(84,19,21,.94) 0%,rgba(52,12,14,.86) 38%,rgba(70,16,18,.55) 70%,rgba(70,16,18,.35) 100%)}
 .hero-bg{position:absolute;inset:0;z-index:-2}
 .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:75% 30%}
 .hero h1{color:#fff;font-size:clamp(36px,9vw,64px);line-height:1.06;letter-spacing:-.015em}
@@ -369,7 +369,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 .steps .n{background:transparent;border:1.5px solid var(--gold);color:var(--brand-ink)}
 .onum{font-family:var(--body);font-weight:600;font-size:19px}
 .faq summary{font-weight:600}
-.mtd,.final{background:#2A0C0E}
+.mtd,.final{background:#6B1818}
 .mtd h2,.final h2{font-weight:600}
 .final h2::after,.mtd h2::after{content:"";display:block;width:56px;height:2px;background:#E9C47A;margin-top:18px}
 
@@ -378,7 +378,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none}}
 
-@media (max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(26,8,9,.78) 0%,rgba(40,10,12,.88) 55%,rgba(30,8,9,.96) 100%)}.hero-bg img{object-position:70% 20%}}
+@media (max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(84,19,21,.8) 0%,rgba(84,19,21,.88) 55%,rgba(84,19,21,.96) 100%)}.hero-bg img{object-position:70% 20%}}
 @media (min-width:1000px){.hero-grid{padding-block:72px 88px}}
 .hero-grid>*,.call-block,.hero-card{min-width:0}
 .word b{letter-spacing:.08em;font-size:15px}
@@ -389,15 +389,15 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 .section{padding-block:72px}
 .head{margin-bottom:36px}
 /* hero: burgundy + UK map */
-.hero{background:radial-gradient(900px 600px at 80% 40%,#4A1418 0%,#2A0C0E 60%,#1E0809 100%);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.hero{background:radial-gradient(900px 600px at 80% 40%,#7A1E1F 0%,#6B1818 60%,#541315 100%);color:#fff;position:relative;overflow:hidden;isolation:isolate}
 .hero::before{content:none}
 .ukmap{position:absolute;z-index:-1;height:150%;width:auto;right:-38%;top:-12%;opacity:.55;pointer-events:none}
 .hero-in{padding-block:72px 84px;max-width:1180px}
 .hero h1{font-size:clamp(38px,9.4vw,72px);line-height:1.04;max-width:13ch;margin-top:4px}
 .hero .lead{margin-top:22px;font-size:clamp(17px,4.4vw,20px);color:rgba(255,255,255,.82);max-width:34ch}
 .hero-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-.btn-gold{background:#E9C47A;color:#2A0C0E}.btn-gold:hover{background:#F2D594}
-.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.btn-outline:hover{background:#fff;color:#2A0C0E}
+.btn-gold{background:#E9C47A;color:#6B1818}.btn-gold:hover{background:#F2D594}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.btn-outline:hover{background:#fff;color:#6B1818}
 .hero .btn,.speak .btn{min-height:56px;padding-inline:28px}
 /* call band */
 .callband{background:var(--bg);padding-block:0 8px}
@@ -420,7 +420,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 .obody{padding:20px 22px 18px;display:flex;flex-direction:column;flex:1}
 .ocard h3 a{text-decoration:none;color:var(--ink)}.ocard h3 a:hover{color:var(--brand-ink)}
 /* speak to us */
-.speak{background:#2A0C0E;color:#fff}
+.speak{background:#6B1818;color:#fff}
 .speak-grid{display:grid;gap:32px;padding-block:72px}
 .speak .eyebrow{color:#E9C47A}
 .speak h2{color:#fff;font-size:clamp(30px,7vw,46px);line-height:1.1}
@@ -450,14 +450,14 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 @media (max-width:359px){.word b{font-size:12px;letter-spacing:.04em}.brand{gap:7px}}
 /* Google rating */
 .t-stars{display:flex;gap:3px;color:var(--gold)}.t-stars .i{width:17px;height:17px}
-.gcard{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-bottom:28px;padding:26px 28px;border-radius:18px;background:linear-gradient(135deg,#2A0C0E,#4A1418);color:#fff;box-shadow:0 24px 50px -30px rgba(40,10,10,.6)}
+.gcard{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-bottom:28px;padding:26px 28px;border-radius:18px;background:linear-gradient(135deg,#6B1818,#7A1E1F);color:#fff;box-shadow:0 24px 50px -30px rgba(40,10,10,.6)}
 .g-score{display:flex;align-items:center;gap:18px}
 .g-num{font-family:var(--head);font-size:56px;line-height:1;color:#fff}
 .g-num:not([hidden])+div{border-left:1px solid rgba(233,196,122,.4);padding-left:18px}
 .g-stars{display:flex;gap:4px;color:#E9C47A}.g-stars .i{width:24px;height:24px}
 .g-label{margin-top:8px!important;font-size:16px;color:rgba(255,255,255,.85)}
 .g-btn{color:#fff!important;border-color:rgba(255,255,255,.55)!important;min-height:48px}
-.g-btn:hover{background:#fff!important;color:#2A0C0E!important}
+.g-btn:hover{background:#fff!important;color:#6B1818!important}
 .g-btn .i{width:16px;height:16px}
 .quote .stars{color:var(--gold)}
 /* credits */
@@ -482,7 +482,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
 @media (min-width:1260px){.nav-toggle{display:none}}
 @media (max-width:1259px){.main-nav .nav-list{padding:6px 20px 18px}}
 .ophoto{position:relative}
-.obadge{position:absolute;left:12px;bottom:12px;background:rgba(26,8,9,.82);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:50px;backdrop-filter:blur(4px)}
+.obadge{position:absolute;left:12px;bottom:12px;background:rgba(84,19,21,.88);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:50px;backdrop-filter:blur(4px)}
 /* ===== interactive office map ===== */
 .ukmap{position:absolute;z-index:0;height:150%;aspect-ratio:600/1071;right:-38%;top:-12%;opacity:.55;pointer-events:none}
 .ukmap-svg{display:block;width:100%;height:100%}
@@ -498,7 +498,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.01em}
   .mlabel{display:block;position:absolute;background:none;border:0;padding:4px 6px;font:600 13.5px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#F0D9A0;cursor:pointer;white-space:nowrap;border-radius:6px;transition:color .15s,background-color .15s}
   .mlabel.r{transform:translate(2px,-50%)}
   .mlabel.l{transform:translate(calc(-100% - 2px),-50%)}
-  .mlabel:hover,.mlabel[aria-expanded="true"]{color:#2A0C0E;background:#E9C47A}
+  .mlabel:hover,.mlabel[aria-expanded="true"]{color:#6B1818;background:#E9C47A}
   .mcard:not([hidden]){display:block;position:absolute;width:272px;background:#FFFFFF;color:#1A1414;border-radius:16px;padding:18px 18px 16px;box-shadow:0 24px 50px -18px rgba(0,0,0,.55);transform:translateY(-50%);z-index:3;animation:mcardin .18s ease-out}
   @keyframes mcardin{from{opacity:0;transform:translateY(-50%) translateX(6px)}to{opacity:1;transform:translateY(-50%)}}
   .mcard h3{font-size:22px;color:#1A1414}
@@ -570,6 +570,11 @@ fieldset.field[hidden]{display:none}
 .hero .lead{max-width:44ch}
 /* Hero in logo burgundy */
 .hero{background:radial-gradient(900px 600px at 78% 40%,#7A1E1F 0%,#6B1818 45%,#541315 100%)}
+
+/* Logo burgundy for all dark sections */
+.mtd,.speak{background:radial-gradient(900px 600px at 80% 30%,#7A1E1F 0%,#6B1818 50%,#5C1517 100%)}
+.gcard{background:linear-gradient(135deg,#6B1818,#7A1E1F)}
+.mtd .checker{box-shadow:0 30px 60px -30px rgba(40,8,10,.55)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "name": "Care Accountancy", "url": "https://careaccountancy.co.uk/", "email": "info@careaccountancy.co.uk", "department": [{"@type": "AccountingService", "name": "Care Accountancy – Leeds", "telephone": "+441138870218", "address": {"@type": "PostalAddress", "streetAddress": "94 Street Lane, Roundhay", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Batley", "telephone": "+441924927447", "address": {"@type": "PostalAddress", "streetAddress": "504B Bradford Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – London", "telephone": "+442080908998", "address": {"@type": "PostalAddress", "streetAddress": "180 King's Cross Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Bradford", "telephone": "+441274296345", "address": {"@type": "PostalAddress", "streetAddress": "370A Otley Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Birmingham", "telephone": "+441217268542", "address": {"@type": "PostalAddress", "streetAddress": "9 Sheaf Lane, Coventry Road", "addressCountry": "GB"}}, {"@type": "AccountingService", "name": "Care Accountancy – Reading", "telephone": "+441184663466", "address": {"@type": "PostalAddress", "streetAddress": "9 Greyfriars Road", "addressCountry": "GB"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the first consultation free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your first consultation is free with no obligation, so you can see if we're the right fit."}}, {"@type": "Question", "name": "How much do your services cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on what you need. We agree a fixed fee with you before any work starts, so there are no surprises."}}, {"@type": "Question", "name": "How do I switch from my current accountant?", "acceptedAnswer": {"@type": "Answer", "text": "Just get in touch. With your permission we contact your current accountant, collect your records and take over your deadlines."}}, {"@type": "Question", "name": "Do I need to visit an office?", "acceptedAnswer": {"@type": "Answer", "text": "No. You're welcome to visit any of our offices, or work with us by phone, email, WhatsApp and video call."}}, {"@type": "Question", "name": "Can you help if HMRC has opened an enquiry?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We support clients through HMRC enquiries and can deal with HMRC for you. Call us as early as you can."}}]}</script>
